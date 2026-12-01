@@ -1,0 +1,14 @@
+id,name,department,salary,city,joining_date,name_missing,joining_date_missing,salary_outlier
+1,Arun,IT,45000,Chennai,2024-01-15,False,False,False
+2,Priya,HR,55000,Mumbai,2023-05-20,False,False,False
+3,Rahul,Sales,60000,Bangalore,2022-08-10,False,False,False
+4,Divya,IT,60000,Chennai,2024-02-12,False,False,False
+5,Karthik,Finance,75000,Mumbai,2021-11-05,False,False,False
+6,Meena,HR,50000,Bangalore,2023-07-18,False,False,False
+7,Suresh,IT,90000,Chennai,2022-04-25,False,False,False
+8,Anitha,Sales,65000,Mumbai,2024-03-10,False,False,False
+10,Ravi,Finance,60000,Bangalore,2023-09-14,False,False,False
+12,John,Sales,120000,Chennai,2022-12-01,False,False,True
+13,Sneha,IT,58000,Mumbai,2024-06-11,False,False,False
+14,Manoj,Finance,70000,Bangalore,2023-10-21,False,False,False
+15,Kavya,HR,52000,Chennai,2024-07-19,False,False,False

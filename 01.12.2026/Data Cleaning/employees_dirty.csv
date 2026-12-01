@@ -1,0 +1,17 @@
+
+id,name,department,salary,city,joining_date
+1,arun,IT,45000, chennai ,2024-01-15
+2,PRIYA,HR,55000,MUMBAI,2023-05-20
+3,Rahul,Sales,60000,Bangalore,2022-08-10
+4,divya,IT,,Chennai,2024-02-12
+5,Karthik,Finance,75000,Mumbai,2021-11-05
+6,meena,HR,50000, bangalore ,2023-07-18
+7,Suresh,IT,90000,Chennai,2022-04-25
+8,ANITHA,Sales,65000,Mumbai,2024-03-10
+9,Arun,IT,45000, chennai ,2024-01-15
+10,Ravi,Finance,,Bangalore,2023-09-14
+11,Priya,HR,55000,MUMBAI,2023-05-20
+12,John,Sales,120000,Chennai,2022-12-01
+13,Sneha,IT,58000,Mumbai,2024-06-11
+14,Manoj,Finance,70000,Bangalore,2023-10-21
+15,Kavya,HR,52000,Chennai,2024-07-19
